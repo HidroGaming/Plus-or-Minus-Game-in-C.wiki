@@ -1,0 +1,1 @@
+You go to the [release page](https://github.com/hidrogaming/plus-or-minus-game-in-c/releases) and run the files
